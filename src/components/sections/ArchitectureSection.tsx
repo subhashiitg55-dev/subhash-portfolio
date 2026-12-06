@@ -8,7 +8,7 @@ export function ArchitectureSection() {
       id="architecture"
       eyebrow="System architecture"
       title="Explore the architecture"
-      description="Three systems, drawn from their documentation. Hover or select a component to trace its connections; switch systems with the tabs or arrow keys."
+      description="Three production-grade systems distilled from implementation documentation. Inspect each component, trace dependencies, and compare how architecture choices change by problem type."
     >
       <ArchitectureExplorer />
     </Section>

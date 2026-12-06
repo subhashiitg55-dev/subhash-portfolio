@@ -19,18 +19,18 @@ export function About() {
       <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
         <Reveal className="space-y-5 text-base leading-relaxed text-pretty text-muted sm:text-lg">
           <p>
-            I am a Software Engineer in Bajaj Finserv&apos;s product engineering unit, working across full-stack and AI. I
-            joined from the AI Engineer cohort, where I owned LLM-powered features for ReqEase — agentic workflows, prompt
-            systems and AI quality automation.
+            I am a Software Engineer in Bajaj Finserv&apos;s product engineering unit, working across full-stack systems and
+            applied AI. I joined from the AI Engineer cohort and now build enterprise workflow automation products with
+            strong execution, quality and governance.
           </p>
           <p>
             Most of my work sits where models meet production: LangGraph agents with routing and scoring gates, FastAPI
-            services with tenant isolation and RBAC, Celery pipelines for the slow parts, and the harnesses that make
-            AI-written code trustworthy enough to merge.
+            services with tenant isolation and RBAC, Celery pipelines for long-running jobs, and engineering harnesses that
+            make AI-generated code reliable enough for enterprise delivery.
           </p>
           <p>
-            I studied at IIT Guwahati, and I care about the unglamorous parts — observability, evidence, security fixes,
-            and helping teammates adopt new ways of working.
+            I studied at IIT Guwahati and I care deeply about the foundations that keep systems dependable at scale:
+            observability, evidence-based release quality, security hardening, and team-wide adoption.
           </p>
         </Reveal>
 

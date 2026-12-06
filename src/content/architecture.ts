@@ -1,4 +1,4 @@
-export type ArchitectureId = "reqease" | "ai-sdlc-harness" | "design-to-code";
+export type ArchitectureId = "enterprise-ai-workflow-platform" | "ai-sdlc-harness" | "design-to-code";
 
 export interface ArchNode {
   id: string;
@@ -32,13 +32,13 @@ export interface Architecture {
   edges: ArchEdge[];
 }
 
-const reqease: Architecture = {
-  id: "reqease",
-  title: "ReqEase 2.0+",
+const enterpriseWorkflowPlatform: Architecture = {
+  id: "enterprise-ai-workflow-platform",
+  title: "Enterprise AI Workflow Automation Platform",
   summary:
     "Layered microservices around one gateway. Domain logic lives in shared pip packages so the backend, Celery and Azure services reuse it.",
-  source: "Simplified from the ReqEase 2.0 platform walkthrough. Service names generalised; no internal endpoints shown.",
-  projectSlug: "reqease",
+  source: "Simplified from an enterprise internal platform walkthrough. Service names are generalized; no internal endpoints shown.",
+  projectSlug: "enterprise-ai-workflow-platform",
   layers: [
     {
       label: "Client",
@@ -428,7 +428,7 @@ const designToCode: Architecture = {
   ],
 };
 
-export const architectures: Architecture[] = [reqease, harness, designToCode];
+export const architectures: Architecture[] = [enterpriseWorkflowPlatform, harness, designToCode];
 
 /**
  * Looks up an architecture by id.

@@ -9,7 +9,7 @@ export function Philosophy() {
       id="philosophy"
       eyebrow="Principles"
       title="How I think about engineering"
-      description="Six convictions, each backed by something I have actually shipped."
+      description="Six operating principles, each grounded in work I have delivered in real enterprise environments."
     >
       <ol className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-2 lg:grid-cols-3">
         {principles.map((p, i) => (

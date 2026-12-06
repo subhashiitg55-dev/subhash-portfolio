@@ -17,15 +17,15 @@ interface ButtonLinkProps {
 }
 
 const variants: Record<Variant, string> = {
-  primary: "bg-ink text-canvas hover:bg-white",
-  secondary: "border border-line-strong bg-surface text-ink hover:border-accent/60 hover:bg-surface-2",
+  primary: "bg-ink text-canvas hover:bg-white shadow-[0_8px_24px_-12px_rgb(0_0_0/0.7)]",
+  secondary: "border border-line-strong bg-surface/80 text-ink hover:border-accent/60 hover:bg-surface-2",
   ghost: "text-muted hover:text-ink",
 };
 
 /** Link styled as a button. Uses next/link for internal routes and a plain anchor otherwise. */
 export function ButtonLink({ href, children, variant = "primary", className, external, download, ariaLabel }: ButtonLinkProps) {
   const classes = cn(
-    "inline-flex h-11 items-center justify-center gap-2 rounded-full px-5 text-sm font-medium transition-colors duration-200",
+    "inline-flex h-11 items-center justify-center gap-2 rounded-full px-5 text-sm font-medium tracking-[-0.01em] transition-colors duration-200",
     variants[variant],
     className,
   );

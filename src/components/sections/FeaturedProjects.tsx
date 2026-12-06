@@ -13,7 +13,7 @@ export function FeaturedProjects() {
       id="work"
       eyebrow="Selected work"
       title="Systems I have built and shaped"
-      description="Enterprise AI platforms, the harness that governs AI-written code, and the infrastructure that lets many products share one design system. Each card opens a case study."
+      description="Enterprise AI platforms, governed engineering tools, and reusable design systems built for real-world delivery."
     >
       <ul className="grid gap-4 lg:grid-cols-6">
         {projects.map((project, i) => (

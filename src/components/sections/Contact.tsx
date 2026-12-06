@@ -1,4 +1,4 @@
-import { Download, Mail } from "lucide-react";
+import { Download, Mail, MessageCircle } from "lucide-react";
 import { profile } from "@/content/profile";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { CopyButton } from "@/components/ui/CopyButton";
@@ -19,7 +19,7 @@ export function Contact() {
         <h2 id="contact-heading" className="text-gradient mt-4 text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
           Have an interesting engineering problem?
         </h2>
-        <p className="mt-5 text-lg text-muted">Let&apos;s build something meaningful.</p>
+        <p className="mt-5 text-lg text-muted">Let&apos;s discuss how to turn it into a reliable, production-ready system.</p>
 
         <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
           <ButtonLink href={`mailto:${profile.email}`}>
@@ -30,6 +30,9 @@ export function Contact() {
         </div>
 
         <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
+          <ButtonLink href={profile.whatsapp.href} external variant="secondary">
+            <MessageCircle className="size-4" aria-hidden="true" /> WhatsApp {profile.whatsapp.number}
+          </ButtonLink>
           <ButtonLink href={profile.links.linkedin} external variant="secondary">
             <LinkedInIcon className="size-4" /> LinkedIn
           </ButtonLink>

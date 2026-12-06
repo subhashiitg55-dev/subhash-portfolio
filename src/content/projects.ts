@@ -44,15 +44,15 @@ export interface Project {
   links?: { label: string; href: string }[];
 }
 
-const reqease: Project = {
-  slug: "reqease",
-  title: "ReqEase 2.0+",
+const enterpriseWorkflowPlatform: Project = {
+  slug: "enterprise-ai-workflow-platform",
+  title: "Enterprise AI Workflow Automation Platform",
   tagline: "Enterprise AI requirements engineering platform",
   category: "Enterprise AI Platform",
   context: "Bajaj Finserv · Team project",
   role: "Software Engineer (Full Stack & AI)",
   summary:
-    "A multi-tenant, role-based, audited platform that turns a conversation with AI into a governed Knowledge Base, Change Requests, Azure DevOps user stories and test artifacts — then folds shipped changes back into the Knowledge Base.",
+    "A multi-tenant, role-based, audited platform that transforms AI conversations into governed Knowledge Base updates, Change Requests, Azure DevOps user stories, and test assets, then merges production changes back into source context.",
   tech: ["Next.js", "FastAPI", "LangGraph", "TypeScript", "Python", "Celery", "MongoDB", "Redis", "Azure DevOps"],
   highlights: [
     "12+ production microservices shipped with the team",
@@ -62,11 +62,11 @@ const reqease: Project = {
   flagship: true,
   caseStudy: {
     overview: [
-      "ReqEase 2.0+ is an AI-powered requirements engineering platform built for Bajaj Finserv. It is multi-tenant, role-based, audited and microservices-based, and serves multiple business units.",
+      "This is an enterprise AI workflow automation platform built for regulated, multi-team delivery environments. It is multi-tenant, role-based, audited, and microservices-driven.",
       "Users describe a requirement in an AI Canvas. The agent turns it into a Knowledge Base (KB) for an application or component, or into a Change Request (CR) grounded in that KB. Approved CRs become Azure DevOps user stories and test artifacts. When a story goes live, the change is merged back so the next CR starts from current context.",
     ],
     problem: [
-      "Requirement documents were drafted by hand, scored inconsistently and re-typed into delivery tools. Context about how an application actually behaves lived in people's heads, so every new change started from incomplete information.",
+      "Requirement documents were drafted manually, evaluated inconsistently, and repeatedly copied into downstream delivery tools. Critical product context often lived in individual teams rather than in governed systems.",
       "The platform also had to work for many business units with different hierarchies, approvers and templates — without leaking data between tenants.",
     ],
     challenges: [
@@ -80,7 +80,7 @@ const reqease: Project = {
       { title: "Security (VAPT)", detail: "CORS allowlist, upload content validation, safe download headers and prompt-injection guards." },
       { title: "Conversation resume", detail: "A MongoDB checkpointer stores every thread, with a guard for resuming threads that no longer exist." },
     ],
-    architecture: "reqease",
+    architecture: "enterprise-ai-workflow-platform",
     architectureNotes: [
       "One FastAPI gateway hosts all domain routers using Router → Controller → Service → Repository with Beanie ODM.",
       "The canvas agent is a separate LangGraph service the frontend streams from directly.",
@@ -161,7 +161,7 @@ const reqease: Project = {
       { value: "100+", label: "documents assessed automatically for requirements quality" },
       { value: "10+", label: "repositories deployed through Azure Pipelines" },
     ],
-    outcomeNote: "Figures as stated on my resume. Architecture is a team effort; the contributions above are mine.",
+    outcomeNote: "Metrics are intentionally anonymized and represented at a non-sensitive level. Architecture is a team effort; the contributions above are mine.",
     capabilities: [
       { label: "AI Canvas · KB generation & scoring", status: "live" },
       { label: "Change Requests & approval workflow", status: "live" },
@@ -260,7 +260,7 @@ const harness: Project = {
       "Selected as a cross-team champion for the organisation's AI SDLC harness initiative, helping shape and advance engineering workflows.",
       "Contributed to developing the organisation-wide technical harness — reusable engineering capabilities and workflows.",
       "Built an early-stage testing-harness capability within the team, troubleshot implementation issues, resolved blockers and supported teammates in adopting the process.",
-      "Applied the harness day to day on ReqEase with path-scoped instructions and specialised agents.",
+      "Applied the harness day to day on the enterprise AI workflow platform with path-scoped instructions and specialised agents.",
     ],
     outcomes: [],
     outcomeNote: "This is an organisation-level initiative with many contributors. I have not published quantitative outcomes for it.",
@@ -458,7 +458,7 @@ const translation: Project = {
   },
 };
 
-export const projects: Project[] = [reqease, harness, designToCode, fitverse, rag, translation];
+export const projects: Project[] = [enterpriseWorkflowPlatform, harness, designToCode, fitverse, rag, translation];
 
 /**
  * Finds a project by its URL slug.

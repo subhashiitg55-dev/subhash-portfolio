@@ -9,7 +9,7 @@ export const principles: Principle[] = [
   {
     title: "Build systems, not just features.",
     detail: "A feature ships once. A system keeps shipping features — so I invest in the layers that make the next ten changes cheaper.",
-    evidence: "ReqEase keeps domain logic in shared Python packages reused by the gateway, Celery workers and Azure services.",
+    evidence: "The enterprise workflow platform keeps domain logic in shared Python packages reused by the gateway, Celery workers and Azure services.",
   },
   {
     title: "Make AI reliable through engineering, not prompts alone.",
@@ -29,7 +29,7 @@ export const principles: Principle[] = [
   {
     title: "Treat security and quality as architectural requirements.",
     detail: "Tenant isolation, upload validation and prompt-injection guards belong in the design, not in a final audit.",
-    evidence: "VAPT fixes in ReqEase: CORS allowlists, upload validation, safe download headers, prompt-injection guards.",
+    evidence: "VAPT hardening in production: CORS allowlists, upload validation, safe download headers, prompt-injection guards.",
   },
   {
     title: "Prefer measurable outcomes over technical hype.",

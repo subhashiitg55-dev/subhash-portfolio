@@ -16,9 +16,9 @@ export function SpotlightCard({ children, className }: { children: ReactNode; cl
     <div
       onMouseMove={onMove}
       className={cn(
-        "group relative overflow-hidden rounded-2xl border border-line bg-surface transition-colors duration-300 hover:border-line-strong",
+        "group relative overflow-hidden rounded-2xl border border-line bg-surface/88 transition-colors duration-300 hover:border-line-strong",
         "before:pointer-events-none before:absolute before:inset-0 before:opacity-0 before:transition-opacity before:duration-300 hover:before:opacity-100",
-        "before:bg-[radial-gradient(420px_circle_at_var(--mx)_var(--my),rgb(128_136_255/0.10),transparent_60%)]",
+        "before:bg-[radial-gradient(420px_circle_at_var(--mx)_var(--my),rgb(54_198_211/0.11),transparent_60%)]",
         className,
       )}
     >

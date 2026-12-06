@@ -1,16 +1,17 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { IBM_Plex_Mono, Sora } from "next/font/google";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { AiAtmosphere } from "@/components/layout/AiAtmosphere";
 import { Providers } from "@/components/Providers";
 import { profile, siteUrl } from "@/content/profile";
 import "./globals.css";
 
-const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
-const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
+const soraSans = Sora({ variable: "--font-geist-sans", subsets: ["latin"], weight: ["400", "500", "600", "700"] });
+const plexMono = IBM_Plex_Mono({ variable: "--font-geist-mono", subsets: ["latin"], weight: ["400", "500", "600"] });
 
 const description =
-  "Subhash Salunkhe — AI and full-stack engineer building enterprise AI platforms, agentic workflows and developer infrastructure that make AI-powered development reliable.";
+  "Subhash Salunkhe — AI and full-stack engineer building enterprise AI workflow automation systems, agentic products, and developer infrastructure for production delivery.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -42,10 +43,18 @@ export const viewport: Viewport = {
   colorScheme: "dark",
 };
 
+/**
+ * Root HTML layout for global metadata, navigation and persistent ambient visuals.
+ *
+ * @param props - Layout props.
+ * @param props.children - Route content rendered inside the main landmark.
+ * @returns The application shell.
+ */
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body className="flex min-h-dvh flex-col">
+    <html lang="en" className={`${soraSans.variable} ${plexMono.variable}`}>
+      <body className="relative flex min-h-dvh flex-col overflow-x-clip">
+        <AiAtmosphere />
         <a
           href="#main"
           className="sr-only z-[100] rounded-md bg-ink px-4 py-2 text-sm text-canvas focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
@@ -53,11 +62,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to content
         </a>
         <Providers>
-          <Navbar />
-          <main id="main" className="flex-1">
-            {children}
-          </main>
-          <Footer />
+          <div className="relative z-10 flex min-h-dvh flex-col">
+            <Navbar />
+            <main id="main" className="flex-1">
+              {children}
+            </main>
+            <Footer />
+          </div>
         </Providers>
       </body>
     </html>

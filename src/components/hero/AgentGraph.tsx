@@ -24,7 +24,7 @@ function curve(x1: number, y1: number, x2: number, y2: number): string {
 }
 
 /**
- * Animated, simplified view of the ReqEase canvas intent router.
+ * Animated, simplified view of an enterprise AI canvas intent router.
  * Cycles through branches; holds still when the user prefers reduced motion.
  */
 export function AgentGraph() {

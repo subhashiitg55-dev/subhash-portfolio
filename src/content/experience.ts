@@ -16,8 +16,8 @@ export const timeline: TimelineEntry[] = [
     location: "Pune, India",
     kind: "work",
     points: [
-      "Selected from the AI Engineer cohort to join the newly formed product engineering unit, delivering full-stack and AI capabilities for ReqEase 2.0+ and related products.",
-      "Designed and developed ReqEase 2.0+, an enterprise AI-powered requirements platform with 12+ microservices serving multiple business units.",
+      "Selected from the AI Engineer cohort to join the newly formed product engineering unit, delivering full-stack and AI capabilities for enterprise workflow products.",
+      "Designed and developed an enterprise AI workflow automation platform with 12+ microservices serving multiple business units.",
       "Led SaaSification: tenant-scoped data isolation, tenant-aware routing, onboarding flows and configuration management across 10+ repositories.",
       "Cross-team champion for the organization's AI SDLC harness; contributed to the technical harness and built an early-stage testing-harness capability in the team.",
       "Sole owner of an AI-enabled UI component library intended for horizontal reuse across products.",
@@ -30,7 +30,7 @@ export const timeline: TimelineEntry[] = [
     location: "Pune, India",
     kind: "work",
     points: [
-      "Owned LLM-powered features for ReqEase: agentic workflows, prompt systems and AI quality automation.",
+      "Owned LLM-powered features for an enterprise AI platform: agentic workflows, prompt systems and AI quality automation.",
       "Built the AI Canvas on LangGraph and LangChain with streaming, reflection agents and persistent threads.",
       "Developed knowledge-base and BRD scoring engines using NLP and LLM-based evaluation pipelines.",
       "Integrated LangScout observability for tracing, token usage and cost analytics.",
@@ -67,7 +67,7 @@ export const timeline: TimelineEntry[] = [
 
 /** Recognition listed on the resume. */
 export const achievements: string[] = [
-  "Certificate of Appreciation at Bajaj Finserv for first-year contributions, recognised among a cohort of 50+ new hires.",
+  "Certificate of Appreciation at Bajaj Finserv for first-year contributions, recognized among a cohort of 50+ new hires.",
   "Selected for the newly formed product engineering unit after seven months as an AI Engineer.",
   "Founded FitVerse AI as a solo technical founder.",
 ];

@@ -74,7 +74,7 @@ export function Navbar() {
           >
             SS
           </span>
-          <span className="text-sm font-medium tracking-tight text-ink">{profile.name}</span>
+          <span className="text-sm font-medium tracking-[-0.01em] text-ink">{profile.name}</span>
         </Link>
 
         <ul className="hidden items-center gap-1 md:flex">
@@ -85,7 +85,7 @@ export function Navbar() {
                 aria-current={active === item.id ? "true" : undefined}
                 className={cn(
                   "rounded-full px-3 py-1.5 text-sm transition-colors",
-                  active === item.id ? "bg-white/[0.06] text-ink" : "text-muted hover:text-ink",
+                  active === item.id ? "bg-white/[0.07] text-ink" : "text-muted hover:text-ink",
                 )}
               >
                 {item.label}
@@ -98,7 +98,7 @@ export function Navbar() {
           <a
             href={profile.resume.href}
             download={profile.resume.fileName}
-            className="hidden h-9 items-center gap-1.5 rounded-full border border-line-strong px-4 text-sm text-ink transition-colors hover:border-accent/60 sm:inline-flex"
+            className="hidden h-9 items-center gap-1.5 rounded-full border border-line-strong bg-surface/55 px-4 text-sm text-ink transition-colors hover:border-accent/60 sm:inline-flex"
           >
             <Download className="size-3.5" aria-hidden="true" />
             Resume
